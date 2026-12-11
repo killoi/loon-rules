@@ -1,0 +1,5 @@
+# Meta Muse - Loon 规则
+# 用法：Loon → 配置 → 规则，导入本文件；或把下面规则粘贴到本地规则里
+# 注意：把 Proxy 换成你自己的节点策略组名（比如「节点选择」）
+DOMAIN-SUFFIX,muse.ai,Proxy
+DOMAIN-SUFFIX,meta.ai,Proxy
