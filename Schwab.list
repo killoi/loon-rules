@@ -1,8 +1,6 @@
-# Charles Schwab （嘉信理财）- Loon 规则
-# 用法：Loon → 配置 → 规则，导入本文件；或把下面规则粘贴到本地规则里
-# 注意：把 Proxy 换成你自己的节点策略组名（比如「节点选择」）
-DOMAIN-SUFFIX,schwab.com,Proxy
-DOMAIN-SUFFIX,schwabapi.com,Proxy
-DOMAIN-SUFFIX,tdameritrade.com,Proxy
-DOMAIN-SUFFIX,thinkorswim.com,Proxy
-DOMAIN-KEYWORD,schwab,Proxy
+# Charles Schwab（嘉信理财）- Loon 规则，走美国节点
+DOMAIN-SUFFIX,schwab.com,美国节点
+DOMAIN-SUFFIX,schwabapi.com,美国节点
+DOMAIN-SUFFIX,tdameritrade.com,美国节点
+DOMAIN-SUFFIX,thinkorswim.com,美国节点
+DOMAIN-KEYWORD,schwab,美国节点
