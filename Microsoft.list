@@ -1,0 +1,24 @@
+# Microsoft 全家桶：Windows/Office/Outlook/OneDrive/Copilot/GitHub/LinkedIn/Xbox
+DOMAIN-SUFFIX,microsoft.com,美国节点
+DOMAIN-SUFFIX,microsoftonline.com,美国节点
+DOMAIN-SUFFIX,windows.com,美国节点
+DOMAIN-SUFFIX,windows.net,美国节点
+DOMAIN-SUFFIX,office.com,美国节点
+DOMAIN-SUFFIX,office365.com,美国节点
+DOMAIN-SUFFIX,live.com,美国节点
+DOMAIN-SUFFIX,outlook.com,美国节点
+DOMAIN-SUFFIX,hotmail.com,美国节点
+DOMAIN-SUFFIX,onedrive.com,美国节点
+DOMAIN-SUFFIX,sharepoint.com,美国节点
+DOMAIN-SUFFIX,bing.com,美国节点
+DOMAIN-SUFFIX,msn.com,美国节点
+DOMAIN-SUFFIX,copilot.microsoft.com,美国节点
+DOMAIN-SUFFIX,azure.com,美国节点
+DOMAIN-SUFFIX,azureedge.net,美国节点
+DOMAIN-SUFFIX,github.com,美国节点
+DOMAIN-SUFFIX,githubusercontent.com,美国节点
+DOMAIN-SUFFIX,linkedin.com,美国节点
+DOMAIN-SUFFIX,xbox.com,美国节点
+DOMAIN-SUFFIX,xboxlive.com,美国节点
+DOMAIN-SUFFIX,skype.com,美国节点
+DOMAIN-SUFFIX,teams.microsoft.com,美国节点

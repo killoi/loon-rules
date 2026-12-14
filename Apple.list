@@ -1,0 +1,10 @@
+# Apple 全家桶：iCloud/App Store/Apple Music/TV/地图
+DOMAIN-SUFFIX,apple.com,苹果服务
+DOMAIN-SUFFIX,icloud.com,苹果服务
+DOMAIN-SUFFIX,icloud-content.com,苹果服务
+DOMAIN-SUFFIX,mzstatic.com,苹果服务
+DOMAIN-SUFFIX,apple-mapkit.com,苹果服务
+DOMAIN-SUFFIX,cdn-apple.com,苹果服务
+DOMAIN-SUFFIX,aaplimg.com,苹果服务
+DOMAIN-SUFFIX,apple.news,苹果服务
+DOMAIN-SUFFIX,apple.co,苹果服务

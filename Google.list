@@ -1,0 +1,21 @@
+# Google 全家桶：搜索/Gmail/YouTube/Gemini/Drive/Maps/Play
+DOMAIN-SUFFIX,google.com,美国节点
+DOMAIN-SUFFIX,googleapis.com,美国节点
+DOMAIN-SUFFIX,gstatic.com,美国节点
+DOMAIN-SUFFIX,googleusercontent.com,美国节点
+DOMAIN-SUFFIX,ggpht.com,美国节点
+DOMAIN-SUFFIX,gmail.com,美国节点
+DOMAIN-SUFFIX,googlemail.com,美国节点
+DOMAIN-SUFFIX,youtube.com,美国节点
+DOMAIN-SUFFIX,youtu.be,美国节点
+DOMAIN-SUFFIX,ytimg.com,美国节点
+DOMAIN-SUFFIX,googlevideo.com,美国节点
+DOMAIN-SUFFIX,gemini.google,美国节点
+DOMAIN-SUFFIX,deepmind.google,美国节点
+DOMAIN-SUFFIX,android.com,美国节点
+DOMAIN-SUFFIX,gvt1.com,美国节点
+DOMAIN-SUFFIX,gvt2.com,美国节点
+DOMAIN-SUFFIX,google.cn,美国节点
+DOMAIN-SUFFIX,google.com.hk,美国节点
+DOMAIN-SUFFIX,blogspot.com,美国节点
+DOMAIN-SUFFIX,blogger.com,美国节点
