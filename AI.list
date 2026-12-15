@@ -1,0 +1,61 @@
+# 美国 AI 分流：走美国节点
+# OpenAI / ChatGPT
+DOMAIN-SUFFIX,openai.com,美国节点
+DOMAIN-SUFFIX,chatgpt.com,美国节点
+DOMAIN-SUFFIX,oaistatic.com,美国节点
+DOMAIN-SUFFIX,oaiusercontent.com,美国节点
+# Anthropic / Claude
+DOMAIN-SUFFIX,anthropic.com,美国节点
+DOMAIN-SUFFIX,claude.ai,美国节点
+DOMAIN-SUFFIX,claude.com,美国节点
+# Google Gemini / AI Studio
+DOMAIN-SUFFIX,gemini.google,美国节点
+DOMAIN-SUFFIX,aistudio.google.com,美国节点
+DOMAIN-SUFFIX,deepmind.google,美国节点
+DOMAIN-SUFFIX,notebooklm.google,美国节点
+DOMAIN-SUFFIX,labs.google,美国节点
+# Meta AI / Muse
+DOMAIN-SUFFIX,meta.ai,美国节点
+DOMAIN-SUFFIX,muse.ai,美国节点
+DOMAIN-SUFFIX,metaaivm.com,美国节点
+# xAI / Grok
+DOMAIN-SUFFIX,x.ai,美国节点
+DOMAIN-SUFFIX,grok.com,美国节点
+# Perplexity
+DOMAIN-SUFFIX,perplexity.ai,美国节点
+# Microsoft Copilot
+DOMAIN-SUFFIX,copilot.microsoft.com,美国节点
+# Midjourney
+DOMAIN-SUFFIX,midjourney.com,美国节点
+# Runway
+DOMAIN-SUFFIX,runwayml.com,美国节点
+# ElevenLabs
+DOMAIN-SUFFIX,elevenlabs.io,美国节点
+# Suno
+DOMAIN-SUFFIX,suno.com,美国节点
+# Cursor
+DOMAIN-SUFFIX,cursor.com,美国节点
+DOMAIN-SUFFIX,cursor.sh,美国节点
+# Windsurf
+DOMAIN-SUFFIX,windsurf.com,美国节点
+# Replit
+DOMAIN-SUFFIX,replit.com,美国节点
+DOMAIN-SUFFIX,repl.co,美国节点
+# Hugging Face
+DOMAIN-SUFFIX,huggingface.co,美国节点
+DOMAIN-SUFFIX,hf.co,美国节点
+# OpenRouter
+DOMAIN-SUFFIX,openrouter.ai,美国节点
+# Poe
+DOMAIN-SUFFIX,poe.com,美国节点
+# Character.AI
+DOMAIN-SUFFIX,character.ai,美国节点
+# Leonardo
+DOMAIN-SUFFIX,leonardo.ai,美国节点
+# Ideogram
+DOMAIN-SUFFIX,ideogram.ai,美国节点
+# Gamma
+DOMAIN-SUFFIX,gamma.app,美国节点
+# Notion AI
+DOMAIN-SUFFIX,notion.so,美国节点
+DOMAIN-SUFFIX,notion.com,美国节点
