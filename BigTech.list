@@ -1,0 +1,98 @@
+# 大公司单独分流：走美国节点
+# Amazon / AWS
+DOMAIN-SUFFIX,amazon.com,美国节点
+DOMAIN-SUFFIX,amazonaws.com,美国节点
+DOMAIN-SUFFIX,awsstatic.com,美国节点
+DOMAIN-SUFFIX,media-amazon.com,美国节点
+DOMAIN-SUFFIX,ssl-images-amazon.com,美国节点
+DOMAIN-SUFFIX,amazonvideo.com,美国节点
+DOMAIN-SUFFIX,primevideo.com,美国节点
+DOMAIN-SUFFIX,audible.com,美国节点
+DOMAIN-SUFFIX,twitch.tv,美国节点
+DOMAIN-SUFFIX,ttvnw.net,美国节点
+# Netflix
+DOMAIN-SUFFIX,netflix.com,美国节点
+DOMAIN-SUFFIX,nflxvideo.net,美国节点
+DOMAIN-SUFFIX,nflximg.net,美国节点
+DOMAIN-SUFFIX,nflxext.com,美国节点
+DOMAIN-SUFFIX,nflxso.net,美国节点
+# Disney
+DOMAIN-SUFFIX,disney.com,美国节点
+DOMAIN-SUFFIX,disneyplus.com,美国节点
+DOMAIN-SUFFIX,disney-plus.net,美国节点
+DOMAIN-SUFFIX,dssott.com,美国节点
+DOMAIN-SUFFIX,bamgrid.com,美国节点
+DOMAIN-SUFFIX,hulu.com,美国节点
+DOMAIN-SUFFIX,espn.com,美国节点
+# Spotify
+DOMAIN-SUFFIX,spotify.com,美国节点
+DOMAIN-SUFFIX,spotifycdn.com,美国节点
+DOMAIN-SUFFIX,scdn.co,美国节点
+# Adobe
+DOMAIN-SUFFIX,adobe.com,美国节点
+DOMAIN-SUFFIX,adobelogin.com,美国节点
+DOMAIN-SUFFIX,adobecc.com,美国节点
+# Salesforce
+DOMAIN-SUFFIX,salesforce.com,美国节点
+DOMAIN-SUFFIX,force.com,美国节点
+# Oracle
+DOMAIN-SUFFIX,oracle.com,美国节点
+DOMAIN-SUFFIX,oraclecloud.com,美国节点
+# PayPal
+DOMAIN-SUFFIX,paypal.com,美国节点
+DOMAIN-SUFFIX,paypalobjects.com,美国节点
+# eBay
+DOMAIN-SUFFIX,ebay.com,美国节点
+DOMAIN-SUFFIX,ebayimg.com,美国节点
+DOMAIN-SUFFIX,ebaystatic.com,美国节点
+# Reddit
+DOMAIN-SUFFIX,reddit.com,美国节点
+DOMAIN-SUFFIX,redditmedia.com,美国节点
+DOMAIN-SUFFIX,redditstatic.com,美国节点
+DOMAIN-SUFFIX,redd.it,美国节点
+# Discord
+DOMAIN-SUFFIX,discord.com,美国节点
+DOMAIN-SUFFIX,discord.gg,美国节点
+DOMAIN-SUFFIX,discordapp.com,美国节点
+DOMAIN-SUFFIX,discordcdn.com,美国节点
+# Zoom
+DOMAIN-SUFFIX,zoom.us,美国节点
+DOMAIN-SUFFIX,zoom.com,美国节点
+# Dropbox
+DOMAIN-SUFFIX,dropbox.com,美国节点
+DOMAIN-SUFFIX,dropboxusercontent.com,美国节点
+# Airbnb
+DOMAIN-SUFFIX,airbnb.com,美国节点
+DOMAIN-SUFFIX,airbnbchina.cn,美国节点
+DOMAIN-SUFFIX,muscache.com,美国节点
+# Uber
+DOMAIN-SUFFIX,uber.com,美国节点
+DOMAIN-SUFFIX,ubereats.com,美国节点
+# Booking
+DOMAIN-SUFFIX,booking.com,美国节点
+DOMAIN-SUFFIX,bstatic.com,美国节点
+# Nvidia
+DOMAIN-SUFFIX,nvidia.com,美国节点
+DOMAIN-SUFFIX,nvidia.cn,美国节点
+# Intel
+DOMAIN-SUFFIX,intel.com,美国节点
+# IBM
+DOMAIN-SUFFIX,ibm.com,美国节点
+# Samsung
+DOMAIN-SUFFIX,samsung.com,美国节点
+# Sony
+DOMAIN-SUFFIX,sony.com,美国节点
+DOMAIN-SUFFIX,playstation.com,美国节点
+DOMAIN-SUFFIX,playstation.net,美国节点
+# Nintendo
+DOMAIN-SUFFIX,nintendo.com,美国节点
+DOMAIN-SUFFIX,nintendo.net,美国节点
+# Steam / Valve
+DOMAIN-SUFFIX,steampowered.com,美国节点
+DOMAIN-SUFFIX,steamcommunity.com,美国节点
+DOMAIN-SUFFIX,steamstatic.com,美国节点
+DOMAIN-SUFFIX,steamcontent.com,美国节点
+# Cloudflare
+DOMAIN-SUFFIX,cloudflare.com,美国节点
+DOMAIN-SUFFIX,cloudflare-dns.com,美国节点
+DOMAIN-SUFFIX,workers.dev,美国节点
