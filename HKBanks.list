@@ -1,0 +1,20 @@
+# 香港银行/支付分流：内地直连（全球直连）
+# 恒生银行
+DOMAIN-SUFFIX,hangseng.com,全球直连
+DOMAIN-SUFFIX,hangsengbank.com,全球直连
+# 大象银行 EleBank（原天星）
+DOMAIN-SUFFIX,elebank.com,全球直连
+DOMAIN-SUFFIX,airstarbank.com,全球直连
+# 汇立银行 WeLab
+DOMAIN-SUFFIX,welab.bank,全球直连
+DOMAIN-SUFFIX,welab.com,全球直连
+# 众安银行 ZA Bank
+DOMAIN-SUFFIX,za.group,全球直连
+DOMAIN-SUFFIX,zabank.com,全球直连
+DOMAIN-SUFFIX,za-insure.com,全球直连
+# 香港支付宝 AlipayHK
+DOMAIN-SUFFIX,alipayhk.com,全球直连
+DOMAIN-SUFFIX,hk.alipay.com,全球直连
+# 汇丰 Reward+
+DOMAIN-SUFFIX,hsbc.com.hk,全球直连
+DOMAIN-SUFFIX,hsbc.com,全球直连
