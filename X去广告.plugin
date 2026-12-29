@@ -1,0 +1,10 @@
+#!name=X去广告
+#!desc=删掉推特App时间线里的推广条目。需开启HTTPS解密并信任证书。
+#!author=Elise
+#!homepage=https://github.com/killoi/loon-rules
+
+[Script]
+http-response ^https:\/\/(api\.twitter\.com|x\.com|twitter\.com)\/.*(HomeTimeline|HomeLatestTimeline|SearchTimeline|TweetDetail|UserTweets|ListLatestTweetsTimeline|graphql) script-path=https://raw.githubusercontent.com/killoi/loon-rules/main/x-adblock.js, requires-body=true, tag=X去广告
+
+[MITM]
+hostname = api.twitter.com, x.com, twitter.com
